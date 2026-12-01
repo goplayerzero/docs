@@ -371,6 +371,66 @@
     {
       "source": "/developer-guide/configuration-guides/integrating-with-opentelemetry/:slug*",
       "destination": "/introduction"
+    },
+    {
+      "source": "/connector/code/github",
+      "destination": "/developer-guide/configuration-guides/importing-code/github"
+    },
+    {
+      "source": "/connector/code/bitbucket",
+      "destination": "/developer-guide/configuration-guides/importing-code/bitbucket"
+    },
+    {
+      "source": "/connector/code/azure",
+      "destination": "/developer-guide/configuration-guides/importing-code/azure"
+    },
+    {
+      "source": "/connector/engineering/datadog",
+      "destination": "/connector/datadog"
+    },
+    {
+      "source": "/connector/pm/jira",
+      "destination": "/connector/jira"
+    },
+    {
+      "source": "/connector/pm/linear",
+      "destination": "/connector/linear"
+    },
+    {
+      "source": "/connector/ticketing/intercom",
+      "destination": "/connector/intercom"
+    },
+    {
+      "source": "/connector/ticketing/servicenow",
+      "destination": "/connector/servicenow"
+    },
+    {
+      "source": "/connector/ticketing/zendesk",
+      "destination": "/connector/zendesk"
+    },
+    {
+      "source": "/connector/crm/salesforce",
+      "destination": "/connector/salesforce"
+    },
+    {
+      "source": "/api-reference/web/setup/segment",
+      "destination": "/developer-guide/configuration-guides/capturing-user-sessions/segment"
+    },
+    {
+      "source": "/api-reference/web/setup/npm",
+      "destination": "/developer-guide/configuration-guides/capturing-user-sessions/npm"
+    },
+    {
+      "source": "/api-reference/web/performance",
+      "destination": "/developer-guide/configuration-guides/capturing-user-sessions/performance"
+    },
+    {
+      "source": "/architecture-and-security/playerzero-philosophy",
+      "destination": "/developer-guide/security/playerzero-philosophy"
+    },
+    {
+      "source": "/developer-guide/configuration-guides/notification-integrations/slack",
+      "destination": "/connector/slack"
     }
   ],
   "integrations": {
